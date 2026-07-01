@@ -1,0 +1,14 @@
+<!DOCTYPE html><html lang="es"><head><meta charset="utf-8">
+<title>Demo movido — redirigiendo…</title>
+<script>
+(function(){
+  var np = location.pathname.replace(/^\/suite-web-territorio(?=\/|$)/, "/demo-suite-web-territorio");
+  if (np === location.pathname) np = "/demo-suite-web-territorio/";
+  location.replace(location.origin + np + location.search + location.hash);
+})();
+</script>
+<meta http-equiv="refresh" content="1; url=https://naowee-tech.github.io/demo-suite-web-territorio/">
+<style>body{font-family:system-ui,-apple-system,sans-serif;padding:2.5rem;color:#273253}</style>
+</head><body>
+Este demo se movió a <a href="https://naowee-tech.github.io/demo-suite-web-territorio/"><b>demo-suite-web-territorio</b></a>. Redirigiendo…
+</body></html>
